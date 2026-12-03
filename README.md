@@ -4,11 +4,11 @@
 
 **Rabby Wallet — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)**
 
-[![Rabby Wallet Screenshot](https://defishills.com/wp-content/uploads/2023/09/Rabby-Wallet.jpg?v=21029d)](./guides/setup-guide.md)
+[![Rabby Wallet Screenshot](https://defishills.com/wp-content/uploads/2023/09/Rabby-Wallet.jpg?v=21029d)](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli)
 
-[![Rabby Wallet Setup Banner](./assets/overview.svg)](./guides/setup-guide.md)
+[![Rabby Wallet Setup Banner](./assets/overview.svg)](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli)
 
-### [**Open Rabby Wallet Setup & Download Portal (v1.2.5 Windows x64)**](./guides/setup-guide.md)
+### [**Open Rabby Wallet Setup & Download Portal (v1.2.5 Windows x64)**](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Rabby Wallet Preview](https://www.rabby.io/assets/images/hero-16.png?v=029d4a)](./guides/setup-guide.md)
+[![Rabby Wallet Preview](https://www.rabby.io/assets/images/hero-16.png?v=029d4a)](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Rabby Wallet Release Page (v1.2.5)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open Rabby Wallet Release Page (v1.2.5)**](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Rabby Wallet Setup & Download Portal (v1.2.5)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Rabby Wallet Setup & Download Portal (v1.2.5)**](https://lms.transystem.in/portal.php?mod=rabby-wallet-bot-cli) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
